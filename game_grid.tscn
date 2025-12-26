@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cr348s1r3s08h"]
+
+[ext_resource type="Script" uid="uid://wqg3om5wgwwp" path="res://game_grid.gd" id="1_d0hfy"]
+
+[node name="GameGrid" type="Node2D"]
+script = ExtResource("1_d0hfy")
